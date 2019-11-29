@@ -2,8 +2,8 @@
 
 **Contenido:**
 
-* CI/CD
-* Plataformas de Cloud Computing
-* Pipeline
-* Docker
-* Notificaciones
+1. CI/CD
+2. Plataformas de Cloud Computing
+3. Pipeline
+4. Docker
+5. Notificaciones
