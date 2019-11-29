@@ -1,0 +1,1 @@
+* Crear el archivo **Dockerfile** en la raíz del proyecto
