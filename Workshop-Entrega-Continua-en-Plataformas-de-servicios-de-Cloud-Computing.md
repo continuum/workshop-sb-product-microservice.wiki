@@ -4,6 +4,9 @@
 
 1. CI/CD
 2. Plataformas de Cloud Computing
-3. Pipeline
-4. [Dockerfile](https://github.com/continuum/workshop-sb-product-microservice/wiki/Dockerfile)
-5. Notificaciones
+3. [Dockerfile](https://github.com/continuum/workshop-sb-product-microservice/wiki/Dockerfile)
+4. Pipeline
+5. GCP
+6. AWS
+7. Heroku
+8. Notificaciones
